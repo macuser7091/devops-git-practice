@@ -25,6 +25,7 @@
 - `git switch <branchname> to switch branch
 - `git branch` shows list of all branches
 - `git branch main` create a new branch named 'main' (only create a new branch not switch to new branch)
+- `git merge dev` this command used to merged dev into main (Note: agar aapko dev branch ko main me merge krna hai to pehle main branch me jana pdega then use this command)
 
 ### some other git commands
 - `git clone <repo-url>` used to clone repository
