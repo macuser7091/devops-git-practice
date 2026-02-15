@@ -17,7 +17,7 @@
 ### viewing changes
 - `git status` show changes file or untracked files
 - `git log` shows commit logs/history
-- `git log --oneline` 
+- `git log --oneline` shows one line commit history
 
 ### git branch
 - `git checkout -b dev` create a new branch (create and switch to new branch)
