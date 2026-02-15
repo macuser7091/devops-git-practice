@@ -26,7 +26,8 @@
 - `git branch` shows list of all branches
 - `git branch main` create a new branch named 'main' (only create a new branch not switch to new branch)
 - `git merge dev` this command used to merged dev into main (Note: agar aapko dev branch ko main me merge krna hai to pehle main branch me jana pdega then use this command)
-
+- `git rebase origin main` is used when changes is required according to the remote.
+- `git rebase main` This command is used when changing required according to local.
 ### some other git commands
 - `git clone <repo-url>` used to clone repository
 - `git remote -v` used to list the current remote repositories associated with your local Git repository
