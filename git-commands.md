@@ -32,6 +32,6 @@
 - `git clone <repo-url>` used to clone repository
 - `git remote -v` used to list the current remote repositories associated with your local Git repository
 - `git stash`
-
+- `git stash pop`
 
 
