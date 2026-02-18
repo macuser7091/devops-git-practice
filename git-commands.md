@@ -1,8 +1,7 @@
 # Git commands for DevOps
 
-## Basic Commands
 
-### Setup & Config
+### git configure & setup
 - `git config --global user.name <username>` This command is used forconfigure username
 - `git config --global user.email <email>` This command is used fo configure email
 - `git config --list` to verify or check your configuration
@@ -14,12 +13,12 @@
 - `git commit -m "message"` make your files staging to tracked
 - `git restore <filename>` used to restore deletes file
 
-### viewing changes
+### viewing logs & changes
 - `git status` show changes file or untracked files
 - `git log` shows commit logs/history
 - `git log --oneline` shows one line commit history
 
-### git branch
+### git branching commands
 - `git checkout -b dev` create a new branch (create and switch to new branch)
 - `git checkout <branchname>` to switch branch
 - `git switch <branchname>` to switch branch
@@ -28,12 +27,13 @@
 - `git merge dev` this command used to merged dev into main (Note: agar aapko dev branch ko main me merge krna hai to pehle main branch me jana pdega then use this command)
 - `git rebase origin main` is used when changes is required according to the remote.
 - `git rebase main` This command is used when changing required according to local.
+
 ### some other git commands
 - `git clone <repo-url>` used to clone repository
 - `git remote -v` used to list the current remote repositories associated with your local Git repository
-- `git stash`
-- `git stash pop`
+- `git stash` This command temporarily saves uncommitted local changes (both staged and unstaged) to a stack
 - `git cherry-pic <commit_id>` allows you to apply specific commits from one branch onto the current branch without merging the entire history
+- `git stash pop` this command is used to re-apply the most recently stashed changes to your current working directory and index, and then delete that specific stash entry from the stash list in a single operation
 - `git stash apply` (not recomended)
 
 
