@@ -27,6 +27,7 @@
 - `git merge dev` this command used to merged dev into main (Note: agar aapko dev branch ko main me merge krna hai to pehle main branch me jana pdega then use this command)
 - `git rebase origin main` is used when changes is required according to the remote.
 - `git rebase main` This command is used when changing required according to local.
+- `git merge dev --squash`
 
 ### some other git commands
 - `git clone <repo-url>` used to clone repository
