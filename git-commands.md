@@ -33,5 +33,6 @@
 - `git remote -v` used to list the current remote repositories associated with your local Git repository
 - `git stash`
 - `git stash pop`
+- `git stash apply` (not recomended)
 
 
