@@ -33,7 +33,7 @@
 - `git remote -v` used to list the current remote repositories associated with your local Git repository
 - `git stash`
 - `git stash pop`
-- `git cherry-pic <commit_id>`
+- `git cherry-pic <commit_id>` allows you to apply specific commits from one branch onto the current branch without merging the entire history
 - `git stash apply` (not recomended)
 
 
