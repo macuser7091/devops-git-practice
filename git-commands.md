@@ -34,4 +34,6 @@
 - `git stash`
 - `git stash pop`
 - `git cherry-pic <commit_id>`
+- `git stash apply` (not recomended)
+
 
