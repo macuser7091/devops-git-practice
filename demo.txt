@@ -1,0 +1,11 @@
+hello, this is a text file to test git stash
+
+first switch is ok
+
+second switch is ok
+
+task 5:
+
+1st commit
+
+2nd commit
